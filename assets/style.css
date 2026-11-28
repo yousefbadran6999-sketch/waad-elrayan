@@ -366,7 +366,7 @@ dialog.lb .next{left:20px}
 .credit .c-tag{color:#8f8274}.credit .c-key{color:#E7D7B4}.credit .c-attr{color:#CDBB9A}
 .credit a.c-val{color:#E0574A;font-weight:700;text-decoration:none}.credit a.c-val:hover{text-decoration:underline}
 .credit .c-bool{color:#7FB3D5}
-:root{--cb:2.2rem}
+:root{--cb:0px}
 body{padding-top:var(--cb)}
 .concept-bar{position:fixed;top:0;inset-inline:0;height:var(--cb);z-index:50;display:flex;align-items:center;justify-content:center;padding:0 1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .site-head{top:var(--cb)}
